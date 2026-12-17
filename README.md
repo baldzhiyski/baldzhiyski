@@ -26,7 +26,7 @@ class HristoBaldzhiyski:
     def __init__(self):
         self.role        = "AI Engineer @ ETAS (Bosch Group)"
         self.location    = "Stuttgart, Germany / Plovdiv, Bulgaria"
-        self.education   = ["University of Stuttgart", "SoftUni"]
+        self.education   = ["University of Stuttgart", "Self-learning"]
         self.focus       = ["LLM systems", "Agent orchestration", "Distributed backends"]
         self.mindset     = "Reliable, production-grade AI — research meets real systems"
 
@@ -38,8 +38,8 @@ AI Engineer with a strong foundation in **software systems**, **distributed back
 Focused on building **reliable, production-grade AI systems**, with particular emphasis on LLM-based architectures, agent orchestration, and scalable AI services.
 
 - 🏢 **Current role:** AI Engineer — **ETAS** (Bosch Group)
-- 📍 **Location:** Stuttgart, Germany
-- 🎓 **Education:** Software Engineering — University of Stuttgart & SoftUni
+- 📍 **Location:** Stuttgart, Germany / Plovdiv, Bulgaria
+- 🎓 **Education:** Software Engineering — University of Stuttgart
 - 🔭 **Focus:** LLM-powered services, RAG, multi-agent systems, accelerator-aware design
 
 ---
